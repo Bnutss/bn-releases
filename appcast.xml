@@ -3,19 +3,22 @@
     <channel>
         <title>BN</title>
         <item>
-            <title>0.3.5</title>
-            <pubDate>Thu, 12 Nov 2026 10:11:12 +0500</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
+            <title>0.4.0</title>
+            <pubDate>Tue, 01 Dec 2026 15:27:10 +0500</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## Что нового
 
-- **Блокировка экрана.** При блокировке и разблокировке Mac чёрный остров больше не «уезжает» вниз и не возвращается тенью — на это время он прячется.
-- **Раскрытие при медленном подводе мыши.** Остров теперь раскрывается при любой скорости движения курсора, а не только при быстром.
-- **Ровный контур челки.** В покое остров целиком прячется за вырезом: края челки не меняются при блокировке и разблокировке.
-- **Меню.** У пункта «Выйти из BN» убран лишний значок «×».
+- **Сигналы Claude Code.** Челка подскажет, когда Claude закончил работу или ждёт вашего ответа: под вырезом появится строка с иконкой терминала и кнопкой «Открыть». Если вы и так смотрите в окно Claude Code, сигнал не мешает.
+- **Разрешения прямо из челки.** Когда Claude просит разрешение, в челке видно, что именно он хочет сделать (команду, файл, адрес), и можно ответить кнопками «Разрешить» или «Отклонить» — или «В терминале». Без ответа через 90 секунд вопрос уходит в терминал.
+- **Сессии Claude Code.** Иконка приложения у каждой сессии, клик открывает её окно. Правый клик: показать папку в Finder, открыть проект в VS Code, скопировать команду продолжения, завершить сессию (переписка сохраняется).
+- **Снимки экрана.** ⌥⇧S — снимок области из любого приложения, сразу в буфер обмена. Карточка под вырезом: перетащить в любое приложение, разметить, скопировать текст со снимка, отправить в Claude Code, в Корзину. Новая вкладка «Снимки» с последними снимками; снимки области, окна и экрана есть и в меню BN.
+- **Компактнее.** Остров и всплывающие карточки подстраиваются под содержимое и стали уже.
+
+После обновления BN один раз предложит включить сигналы Claude Code (если Claude Code уже подключён). Для снимков экрана macOS попросит разрешение «Запись экрана».
 ]]></description>
-            <enclosure url="https://github.com/Bnutss/bn-releases/releases/download/v0.3.5/BN-0.3.5.dmg" length="2459954" type="application/octet-stream" sparkle:edSignature="j37vza65P3oNfSn3JYG9JyYyS5RHEkMCgIvWl4WQr19lto2WINCp/BRxiPskPGaAB0LHa/UxY86h+zpXr3PGDQ=="/>
+            <enclosure url="https://github.com/Bnutss/bn-releases/releases/download/v0.4.0/BN-0.4.0.dmg" length="3147178" type="application/octet-stream" sparkle:edSignature="jZXCShWAcVMVpd+ECtCC9odXjSh5RfSo0XRuQldtSjrigdSYwNlfrbsX2nQiCV542ooTrHYw+/lF4vDynSOOAg=="/>
         </item>
     </channel>
 </rss>
